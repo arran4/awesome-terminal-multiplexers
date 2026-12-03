@@ -48,7 +48,12 @@ These tools directly own or supervise PTY-backed sessions and support detaching 
 
 These applications implement substantial terminal multiplexing or multiplexer-style session management but present it through a graphical frontend rather than running the multiplexing interface inside a terminal. They are kept separate from the terminal-native definition above. Detach/reconnect behavior may be noted as a feature, but is not what determines this classification.
 
+* **cmux** (Swift - 2026) (https://github.com/manaflow-ai/cmux): Graphical libghostty-based terminal with programmable workspaces, splits and coding-agent notifications.
+* **Kero** (Go - 2026) (https://github.com/egoist/kero): Graphical terminal workspace with a separate session daemon, libghostty emulation and persistent panes and scrollback.
+* **Okena** (Rust - 2026) (https://github.com/contember/okena): Graphical terminal multiplexer using alacritty_terminal, with tabs, splits, project workspaces and optional session persistence backends.
 * **Rune** (Go - 2026) (https://github.com/unstablebuild/rune): A GPU-accelerated graphical IDE that directly manages multiple PTY-backed terminal sessions with its own terminal emulation and terminal tabs/windows.
+* **Séance** (Zig - 2026) (https://github.com/no1msd/seance): GTK4 and libghostty-based scrolling terminal multiplexer with programmable workspaces, panes and coding-agent status tracking.
+* **Wave Terminal** (Go/TypeScript - 2022) (https://github.com/wavetermdev/waveterm): Graphical multi-terminal workspace with programmable layouts and durable remote SSH sessions.
 * **WezTerm** (Rust - 2017) (https://github.com/wez/wezterm): Terminal emulator with a separate multiplexer/server architecture supporting reconnectable multiplexing domains.
 
 ### Terminal multiplexing as a secondary purpose
