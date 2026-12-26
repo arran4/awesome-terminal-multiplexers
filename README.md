@@ -2,6 +2,10 @@
 
 This list provides a curated selection of terminal multiplexers. Please contribute if you can.
 
+### Contributing entries
+
+Use the [pull request template](https://github.com/arran4/awesome-terminal-multiplexers/blob/main/.github/PULL_REQUEST_TEMPLATE.md). Follow the format and level of detail of neighboring entries: name, implementation language and year when known, project URL, and a concise factual description. Prefer one short sentence that says what the software does and why it belongs in that category. Include a material platform or feature limitation where relevant. Avoid promotional slogans, subjective praise, unsupported comparisons and implementation details that do not help distinguish the entry. Put supporting evidence, qualifications and longer technical explanations in the pull request rather than the catalogue entry. These standards apply equally to maintainer and external contributions.
+
 ### How this list is organized
 
 For this list, a **terminal multiplexer** multiplexes terminal interfaces, not merely processes or windows. Entries in the main terminal-multiplexer category must satisfy all of these requirements:
