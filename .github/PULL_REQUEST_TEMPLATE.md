@@ -3,6 +3,11 @@
 - Project:
 - Proposed section:
 - Project/source URL:
+- Exact proposed catalogue entry (one Markdown list item):
+
+Match nearby entries: `* **Project** (Language - year) (https://project.example): Concise factual description.` Use the implementation language and year when known; do not guess. Prefer one short sentence describing observable behavior and what distinguishes the project within its proposed category. Mention meaningful platform or feature limitations where relevant.
+
+Avoid marketing slogans, subjective praise (such as “honest”, “best”, or “revolutionary”), and unsupported comparative or performance claims. Use accurate technical terms where they clarify functionality, but leave internal architecture, SDK lists, and lengthy qualifications to the evidence section unless needed to explain category fit. Link supporting evidence below; apply the same standard to all submissions, including maintainer-authored and closed-source entries.
 
 ## Why it fits
 
