@@ -74,6 +74,7 @@ These tools use, configure, or manage an existing terminal multiplexer rather th
 
 * **Mobile SSH** (Android/iOS) (https://mobile-ssh.github.io/): Graphical client for browsing and managing remote tmux, Zellij, and herdr sessions, windows/tabs, and panes over SSH.
 * **MyXterm** (Rust - 2026) (https://github.com/adramelech/MyXterm): Graphical SSH client that presents remote tmux 3.2+ windows as tabs and panes as splits, with window and pane controls.
+* **tmux-llm-rescue** (Python - 2026) (https://github.com/elfenomenokim/tmux-llm-rescue): Lists recent Claude Code, Codex and Kimi conversations after a tmux server is lost, and reopens recorded ones in windows under their old names (macOS and Linux).
 * **tmuxinator** (Ruby - 2010) (https://github.com/tmuxinator/tmuxinator): A tool to automate the creation of sessions with tmux.
 * **tmuxp** (Python - 2013) (https://github.com/tmux-python/tmuxp): A configuration and session manager for tmux, built on libtmux.
 
